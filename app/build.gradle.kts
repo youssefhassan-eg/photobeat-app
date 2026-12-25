@@ -68,7 +68,7 @@ android {
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
         debug {
-            // The debug build is what the doctor installs, so it is signed with the same key.
+            // The debug build is the one people install, so it is signed with the same key.
             signingConfig = if (projectKeystore != null) {
                 signingConfigs.getByName("photobeat")
             } else {

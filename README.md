@@ -66,4 +66,4 @@ The instrumented tests build a real MP4 on a device or emulator and check its du
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+© 2026 Yousef Hassan. All rights reserved.
