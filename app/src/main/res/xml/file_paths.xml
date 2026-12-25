@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="share" path="share/" />
+    <!-- Finished videos live in a folder of their own so a cache cleanup cannot delete them. -->
+    <files-path name="projects" path="projects/" />
+</paths>
